@@ -1,2 +1,3 @@
-# DiscordLiveAlertBot
-A Discord can announce when selected Twitch or Microsoft Mixer channels start streaming.
+DiscordLiveAlertBot
+------
+This bot was written in 2020.
