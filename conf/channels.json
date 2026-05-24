@@ -1,0 +1,11 @@
+{
+"channel": [
+    {"chid":123456789876543210, "msg":"user 開台啦！"}
+    ],
+"twitch": [
+    {"id":"123456789"    , "channels":[0],         "name":"username"}
+    ],
+"mixer":[
+    {"id":"12345678"     , "channels":[],          "name":"username"}
+    ]
+}
